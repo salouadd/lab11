@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">lab11_gps</string>
+    <string name="google_maps_key" templateMergeStrategy="preserve" translatable="false">YOUR_API_KEY_HERE</string>
+</resources>
